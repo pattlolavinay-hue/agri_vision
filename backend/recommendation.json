@@ -1,0 +1,137 @@
+{
+    "Apple Scab Leaf": {
+        "severity": "Moderate",
+        "treatment": "Remove infected leaves and apply appropriate fungicide.",
+        "prevention": "Maintain proper airflow and avoid wet leaves."
+    },
+    "Apple leaf": {
+        "severity": "Healthy",
+        "treatment": "No treatment required. Continue normal care.",
+        "prevention": "Regular monitoring and balanced nutrition."
+    },
+    "Apple rust leaf": {
+        "severity": "Moderate",
+        "treatment": "Apply rust-control fungicide and remove infected parts.",
+        "prevention": "Avoid excess moisture and maintain field hygiene."
+    },
+    "Bell_pepper leaf": {
+        "severity": "Healthy",
+        "treatment": "No treatment required. Monitor plant growth.",
+        "prevention": "Provide adequate nutrients and water."
+    },
+    "Bell_pepper leaf spot": {
+        "severity": "Moderate",
+        "treatment": "Remove affected leaves and apply copper-based fungicide.",
+        "prevention": "Avoid overhead irrigation and maintain spacing."
+    },
+    "Blueberry leaf": {
+        "severity": "Healthy",
+        "treatment": "Continue normal plant care.",
+        "prevention": "Regular inspection for disease symptoms."
+    },
+    "Cherry leaf": {
+        "severity": "Healthy",
+        "treatment": "No treatment required.",
+        "prevention": "Maintain good soil and watering practices."
+    },
+    "Corn Gray leaf spot": {
+        "severity": "High",
+        "treatment": "Apply recommended fungicide and remove infected debris.",
+        "prevention": "Crop rotation and resistant varieties."
+    },
+    "Corn leaf blight": {
+        "severity": "High",
+        "treatment": "Use fungicide treatment and remove infected leaves.",
+        "prevention": "Use disease-resistant seeds."
+    },
+    "Corn rust leaf": {
+        "severity": "Moderate",
+        "treatment": "Apply suitable fungicide if infection spreads.",
+        "prevention": "Monitor crops regularly."
+    },
+    "Peach leaf": {
+        "severity": "Healthy",
+        "treatment": "No treatment required.",
+        "prevention": "Maintain proper nutrition."
+    },
+    "Potato leaf early blight": {
+        "severity": "Moderate",
+        "treatment": "Apply fungicide and remove damaged leaves.",
+        "prevention": "Avoid continuous potato cultivation."
+    },
+    "Potato leaf late blight": {
+        "severity": "High",
+        "treatment": "Apply late blight fungicide immediately.",
+        "prevention": "Use certified seeds and proper drainage."
+    },
+    "Raspberry leaf": {
+        "severity": "Healthy",
+        "treatment": "No treatment required.",
+        "prevention": "Regular monitoring."
+    },
+    "Soyabean leaf": {
+        "severity": "Healthy",
+        "treatment": "Maintain normal crop management.",
+        "prevention": "Balanced fertilizer application."
+    },
+    "Squash Powdery mildew leaf": {
+        "severity": "Moderate",
+        "treatment": "Apply powdery mildew control fungicide.",
+        "prevention": "Improve air circulation."
+    },
+    "Strawberry leaf": {
+        "severity": "Healthy",
+        "treatment": "No treatment required.",
+        "prevention": "Maintain clean cultivation."
+    },
+    "Tomato Early blight leaf": {
+        "severity": "Moderate",
+        "treatment": "Remove infected leaves and apply fungicide.",
+        "prevention": "Avoid leaf wetness and maintain spacing."
+    },
+    "Tomato Septoria leaf spot": {
+        "severity": "Moderate",
+        "treatment": "Apply fungicide and remove infected foliage.",
+        "prevention": "Avoid overhead watering."
+    },
+    "Tomato leaf": {
+        "severity": "Healthy",
+        "treatment": "No treatment required.",
+        "prevention": "Continue regular monitoring."
+    },
+    "Tomato leaf bacterial spot": {
+        "severity": "High",
+        "treatment": "Remove infected leaves and use copper-based sprays.",
+        "prevention": "Use disease-free seeds."
+    },
+    "Tomato leaf late blight": {
+        "severity": "High",
+        "treatment": "Apply fungicide immediately and remove infected plants.",
+        "prevention": "Improve ventilation and avoid excess humidity."
+    },
+    "Tomato leaf mosaic virus": {
+        "severity": "High",
+        "treatment": "Remove infected plants and control insect vectors.",
+        "prevention": "Use virus-free seeds."
+    },
+    "Tomato leaf yellow virus": {
+        "severity": "High",
+        "treatment": "Control whiteflies and remove infected plants.",
+        "prevention": "Use resistant varieties."
+    },
+    "Tomato mold leaf": {
+        "severity": "Moderate",
+        "treatment": "Improve ventilation and apply fungicide.",
+        "prevention": "Reduce humidity around plants."
+    },
+    "grape leaf": {
+        "severity": "Healthy",
+        "treatment": "No treatment required.",
+        "prevention": "Regular vineyard monitoring."
+    },
+    "grape leaf black rot": {
+        "severity": "High",
+        "treatment": "Remove infected grapes/leaves and apply fungicide.",
+        "prevention": "Maintain vineyard hygiene."
+    }
+}

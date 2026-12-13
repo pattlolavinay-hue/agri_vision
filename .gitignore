@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset
+Dataset/
+Dataset_split/
+
+# YOLO training outputs
+runs/
+
+# Model weights
+*.pth
+*.onnx
+*.engine
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# AgriVisionAI
+PlantDoc-Dataset/
+backend/uploads/
+
+# YOLO weights
+backend/*.pt
